@@ -1,0 +1,8 @@
+.DS_Store
+*.psd
+*.ai
+*.fig
+Thumbs.db
+
+# Print masters stay local — site uses optimized files in covers/textures/social
+assets/source/
