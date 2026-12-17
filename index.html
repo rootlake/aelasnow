@@ -33,6 +33,7 @@
         <a href="#story">The Story</a>
         <a href="#series">The Series</a>
         <a href="#author">Author</a>
+        <a href="#list">The List</a>
         <a class="nav-cta" href="#get-the-book">Get the Book</a>
       </nav>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">
@@ -45,6 +46,7 @@
       <a href="#story">The Story</a>
       <a href="#series">The Series</a>
       <a href="#author">Author</a>
+      <a href="#list">The List</a>
       <a href="#get-the-book">Get the Book</a>
     </nav>
 
@@ -172,11 +174,57 @@ They’ll all need to learn how to work together, because their party is about t
               <li><a href="mailto:hello@example.com">Email</a></li>
             </ul>
           </div>
-          <figure class="author-portrait placeholder">
-            <!-- Drop author portrait at assets/brand/author.jpg and remove .placeholder -->
-            <div class="portrait-frame" aria-hidden="true"></div>
-            <figcaption>Author portrait coming soon</figcaption>
-          </figure>
+          <div class="author-photos">
+            <figure class="author-portrait">
+              <picture>
+                <source srcset="assets/brand/author.webp" type="image/webp" />
+                <img
+                  src="assets/brand/author.jpg"
+                  alt="Aela Snow holding The Rose of Averre"
+                  width="800"
+                  height="969"
+                  loading="lazy"
+                />
+              </picture>
+            </figure>
+            <figure class="author-portrait author-portrait-alt">
+              <picture>
+                <source srcset="assets/brand/author-alt.webp" type="image/webp" />
+                <img
+                  src="assets/brand/author-alt.jpg"
+                  alt="Aela Snow with her book"
+                  width="754"
+                  height="1024"
+                  loading="lazy"
+                />
+              </picture>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="list" class="section">
+        <div class="section-inner narrow">
+          <h2>The List</h2>
+          <p class="section-lead">
+            Notes on the book, and a bonus page for list members. The link arrives in the confirmation email, not from this page.
+          </p>
+          <!-- EmailOctopus inline embed replaces this form. Paste the script from Grow → Forms → Add to your website. -->
+          <form class="list-form" action="#" method="post">
+            <label for="list-email">Email</label>
+            <div class="list-row">
+              <input
+                id="list-email"
+                type="email"
+                name="email"
+                required
+                autocomplete="email"
+                placeholder="you@example.com"
+              />
+              <button class="btn btn-primary" type="submit">Join the list</button>
+            </div>
+            <p class="list-note">You’ll get one email to confirm. After you confirm, the bonus page opens from that email.</p>
+          </form>
         </div>
       </section>
     </main>
